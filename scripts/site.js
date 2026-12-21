@@ -18,8 +18,9 @@ drawer.addEventListener('click',e=>{
 },true);
 matchMedia('(max-width:1050px)').addEventListener('change',()=>drawer.close());
 let copyTimer;
+const copyHint=$('.channels output').textContent;
 all('[data-copy]').forEach(b=>b.onclick=async()=>{
- const text=b.querySelector('.value'),status=$('.channels output');
+ const text=(b.closest('.phone-card') || b).querySelector('.value'),status=$('.channels output');
  clearTimeout(copyTimer);
  try{
   await navigator.clipboard.writeText(text.textContent);
@@ -31,7 +32,7 @@ all('[data-copy]').forEach(b=>b.onclick=async()=>{
   const sel=getSelection();sel.removeAllRanges();sel.addRange(range);
   status.textContent='Press and hold the selected text to copy.'
  }
- copyTimer=setTimeout(()=>{status.textContent='Tap a contact to copy it.'},3200);
+ copyTimer=setTimeout(()=>{status.textContent=copyHint},3200);
  setTimeout(()=>{b.classList.remove('copied');b.querySelector('svg:last-child use').setAttribute('href','#i-copy')},2300)
 });
 for(const dialog of all('dialog')){
