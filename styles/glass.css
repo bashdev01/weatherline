@@ -51,7 +51,7 @@ header .book:hover,.chapter .pill:hover,footer .pill:hover{background-color:#244
 @keyframes slideOver{from{opacity:0;transform:translate(32px,-9px) scale(.91)}to{opacity:1;transform:none}}
 .drawerHead{padding:0 2px 15px 5px}
 .drawerHead img{width:150px}
-.drawerHead .close,#drawer .frost,.channels button{
+.drawerHead .close,#drawer .frost,.channels button,.phone-card{
  color:inherit;background:var(--glint),#ffffff09;box-shadow:inset 0 1px 0 #ffffff23;border:1px solid #ffffff30
 }
 .drawerHead .close{width:40px;height:40px}
@@ -97,8 +97,27 @@ header .book:hover,.chapter .pill:hover,footer .pill:hover{background-color:#244
 .channels small{display:block;color:#e0e7e2;font-size:13px}
 .channels output{font-size:13px;color:#e0e7e2;padding-left:5px}
 footer{border-top:1px solid #ffffff29}
-@media(max-width:820px){#contact{grid-template-columns:1fr}.channels button{gap:12px;padding:16px}}
-@media(max-width:390px){.channels button{font-size:15px;gap:9px;padding:14px}.channels button>svg:first-child{width:19px}}
+@media(max-width:820px){#contact{grid-template-columns:1fr}.channels>button{gap:12px;padding:16px}}
+@media(max-width:390px){.channels>button{font-size:15px;gap:9px;padding:14px}.channels button>svg:first-child{width:19px}}
+/* Keep the dialer link separate from the clipboard action. */
+.channels{container-type:inline-size}
+.phone-card{
+ display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;
+ border-radius:21px;padding:18px 20px;backdrop-filter:blur(16px);font-size:clamp(18px,1.5vw,22px)
+}
+.phone-actions{display:flex;gap:9px}
+.phone-actions a,.channels .phone-actions button{
+ display:inline-flex;align-items:center;justify-content:center;gap:8px;
+ min-height:46px;padding:10px 16px;font-size:15px;font-weight:600;border-radius:40px
+}
+.phone-actions a{color:var(--pine);background:var(--glint),var(--peach);box-shadow:var(--rim)}
+.phone-actions a:hover{background-color:var(--cream)}
+.phone-actions a:active{transform:scale(.97)}
+.phone-actions a svg,.channels .phone-actions button>svg:last-child{width:17px;height:17px;margin:0}
+@container (max-width:420px){
+ .phone-card{align-items:stretch;flex-direction:column;padding:16px}
+ .phone-actions>*{flex:1}
+}
 /* Local ZIP lookup */
 .sample{min-height:29px;display:flex;align-items:center}
 #areaStatus:not(:empty){font-size:14px;color:#fff;text-shadow:0 1px 6px #001913}
