@@ -1,0 +1,58 @@
+Weatherline Roofing  /  Portfolio demonstration
+
+The Weatherline wordmark and roof symbol were designed for this demonstration.
+The house, portrait and landscape views, roof variants, and sectional samples are AI-generated illustrations of a fictional property.
+The cutaway shows three representative components only.
+
+Animation
+GSAP 3.13.0. Copyright 2025 GreenSock.
+https://gsap.com/standard-license/
+The library files retain their copyright headers.
+
+Typography
+Newsreader in regular and italic, Public Sans variable, Latin web fonts
+distributed by Fontsource. SIL Open Font License texts included.
+https://fontsource.org/fonts/newsreader
+https://fontsource.org/fonts/public-sans
+
+Photography
+Free Unsplash License. https://unsplash.com/license
+These independent works are visual references. No endorsement or affiliation
+with Weatherline is implied. Do not offer the photographs for resale.
+
+replacement.webp — Zohair Mirza
+https://unsplash.com/photos/person-removing-shingles-from-roof-GXITWKvgm-k
+
+crew.webp — Zohair Mirza
+https://unsplash.com/photos/person-carrying-shingles-on-roof-4XMHsy4Rvi8
+
+repair.webp — Raze Solar
+https://unsplash.com/photos/a-man-in-a-yellow-shirt-is-working-on-a-roof-eFOkg4ZMiBs
+
+craft.webp — Sergio Martins
+https://unsplash.com/photos/hands-using-a-tool-to-fasten-metal-roofing-E07VvBCSSNE
+
+rain.webp — Luke Southern
+https://unsplash.com/photos/a-close-up-of-a-rain-gutter-on-a-roof-ZzZouwiQWV0
+
+inspection.webp — Paragon Exterior
+https://unsplash.com/photos/aerial-view-of-a-suburban-house-with-a-grey-roof--uvuU43FAwQ
+
+porch.webp — Aubrey Odom
+https://unsplash.com/photos/white-and-brown-wooden-house-near-green-trees-during-daytime-ITzfgP77DTg
+
+cottage.webp — Aubrey Odom
+https://unsplash.com/photos/white-and-gray-wooden-house-surrounded-by-green-plants-during-daytime-mrSuM73pmsw
+
+metal.webp — Meg
+https://unsplash.com/photos/grey-metal-roof-white-siding-and-a-dormer-window-YldJ2NIz1Yo
+
+brick.webp — Johnson
+https://unsplash.com/photos/brown-and-white-concrete-house-near-green-trees-under-blue-sky-during-daytime-U6Q6zVDgmSs
+
+farmhouse.webp — Roger Starnes Sr
+https://unsplash.com/photos/a-large-white-farmhouse-with-a-wrap-around-porch-pGH1-iHveX0
+
+blue.webp — Roger Starnes Sr
+https://unsplash.com/photos/a-large-blue-house-sits-on-a-grassy-hill-HCbB3G1BuOY
+https://www.paragonexterior.com/ — aerial view of the Pennsylvania roof
